@@ -1,0 +1,1 @@
+creative, shy, reserved, relaxed, artistic, dependable, introverted, honest, lazy, nice, quiet, silly, clever, sarcastic, anxious, amusing, thoughtful, polite, open-minded, adventurous, colorful, funny, humble, modest, accepting, aloof, attentive, 
